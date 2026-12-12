@@ -35,7 +35,10 @@ php -S 127.0.0.1:8004 -t .
 ```
 
 Then open <http://127.0.0.1:8004/new/index.php> (Bootstrap 5 site) or
-<http://127.0.0.1:8004/old/index.php> (original 4.3.1 site).
+<http://127.0.0.1:8004/old/index.php> (original 4.3.1 site). Unlike C1/C2
+these entry points are PHP (the includes assemble head/nav), so they do
+need the server — only the standalone article pages under `old\news\`
+open directly as static files.
 
 ## Verify
 
